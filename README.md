@@ -1,4 +1,4 @@
-# Two-stage deep learning pipeline for tooth-level caries screening in smartphone intraoral photographs
+# Two-stage deep learning pipeline for tooth-level caries detection in smartphone intraoral photographs
 
 Code of the article:
 
