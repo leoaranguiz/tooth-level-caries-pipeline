@@ -1,8 +1,8 @@
-# Two-stage deep learning pipeline for tooth-level caries detection in smartphone intraoral photographs
+# Two-stage deep learning pipeline for tooth-level caries classification in smartphone intraoral photographs
 
 Code of the article:
 
-> Aranguiz-Gonzalez L, Flores-Cartes R, Tobar-Marambio E, Villena F. A two-stage deep learning pipeline for tooth-level caries classificaton in smartphone intraoral photographs of children and young people: development and internal validation. *BMC Medical Informatics and Decision Making* (under review).
+> Aranguiz-Gonzalez L, Flores-Cartes R, Tobar-Marambio E, Villena F. A two-stage deep learning pipeline for tooth-level caries classification in smartphone intraoral photographs of children and young people: development and internal validation. *BMC Medical Informatics and Decision Making* (under review).
 
 - **Stage 1:** tooth segmentation with FDI numbering (U-Net++ R50, DeepLabV3+ R50, SegFormer-B2, YOLO11m-seg).
 - **Stage 2:** Merged-ICDAS classification of tooth crops (Swin-T, ConvNeXt V2-T, ResNet-50, CoAtNet-0, MaxViT-T, ViT-S/16, YOLO11m-cls).
