@@ -75,7 +75,7 @@ The code in this repository is released under the MIT licence (see `LICENSE`).
 
 The notebooks that run YOLO11 models (2.1, 2.2, 3.1, 3.7 and 4.1) use the [Ultralytics](https://github.com/ultralytics/ultralytics) package, which is distributed under the AGPL-3.0 licence. Anyone who uses or distributes those parts must comply with the Ultralytics licence; the MIT licence of this repository does not change it. The other libraries used (PyTorch, timm, segmentation-models-pytorch, Transformers, Albumentations, NumPy, pandas, OpenCV, scikit-learn, pycocotools) have permissive licences.
 
-The data are released separately under CC BY 4.0 (see the Zenodo record).
+The masks, labels and other data of this study are released separately under CC BY-NC-ND 4.0 (see the Zenodo record). The source photographs are not redistributed; they remain under the CC BY 4.0 licence of the Ahmed et al. record.
 
 ## How to cite
 
