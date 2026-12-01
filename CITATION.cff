@@ -21,5 +21,10 @@ references:
       - family-names: Ahmed
         given-names: S. M. F.
       - name: "et al."
-    doi: 10.5281/zenodo.24396822 
-    data: 10.5281/zenodo.24383687.
+    doi: 10.5281/zenodo.14827784
+  - type: dataset
+    title: "Tooth masks, labels, folds and out-of-fold predictions (data of this study)"
+    authors:
+      - family-names: Aranguiz-Gonzalez
+        given-names: Leonardo
+    doi: 10.5281/zenodo.24383687
