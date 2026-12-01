@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code, please cite the article and the data record."
-title: "Two-stage deep learning pipeline for tooth-level caries screening in smartphone intraoral photographs (code)"
+title: "Two-stage deep learning pipeline for tooth-level caries classification in smartphone intraoral photographs (code)"
 type: software
 authors:
   - family-names: Aranguiz-Gonzalez
@@ -21,4 +21,5 @@ references:
       - family-names: Ahmed
         given-names: S. M. F.
       - name: "et al."
-    doi: 10.5281/zenodo.14827784
+    doi: 10.5281/zenodo.24396822 
+    data: 10.5281/zenodo.24383687.
